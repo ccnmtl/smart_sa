@@ -4,7 +4,7 @@ Markdown==3.11
 simplejson==4.3.0
 psycopg==3.3.0
 cssselect==1.6.0
-lxml==6.1.0
+lxml==6.2.0
 pyparsing==3.3.1
 tornado==6.6.1
 fuzzywuzzy==0.18.0
