@@ -80,7 +80,7 @@ bandit==1.7.1
 
 entrypoints==0.4
 
-cryptography==50.0.0
+cryptography==51.0.1
 idna==3.21
 
 cffi==2.1.0
