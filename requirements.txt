@@ -36,7 +36,7 @@ editdistance==0.8.1
 python-dateutil==4.0.0
 pytz==2026.6
 django-stagingcontext==0.1.0
-sqlparse==0.6.0
+sqlparse==0.6.1
 six==1.17.0
 gunicorn==27.0.1
 
