@@ -15,7 +15,7 @@ if 'test' not in sys.argv and 'jenkins' not in sys.argv:
             'HOST': '',
             'PORT': 5432,
             'USER': '',
-            'PASSWORD': '',
+            'PASSWORD': '',  # nosec B105
             'ATOMIC_REQUESTS': True,
         }
     }

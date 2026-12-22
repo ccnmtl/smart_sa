@@ -25,11 +25,13 @@ class Command(BaseCommand):
 
         print("fetching content from prod...")
         r = requests.get(
-            settings.PROD_BASE_URL + "intervention_admin/content_sync/")
+            settings.PROD_BASE_URL + "intervention_admin/content_sync/",
+            timeout=60)
         zc = r.text
         if not options["dbonly"]:
             r = requests.get(
-                settings.PROD_BASE_URL + "intervention_admin/list_uploads/")
+                settings.PROD_BASE_URL + "intervention_admin/list_uploads/",
+                timeout=60)
             uploads = r.text.split("\n")
 
         with open("data/intervention.zip", "w") as zipfile:
@@ -48,7 +50,7 @@ class Command(BaseCommand):
                 os.makedirs(full_dir)
             except OSError:
                 pass
-            r = requests.get(upload)
+            r = requests.get(upload, timeout=60)
             with open(os.path.join(settings.MEDIA_ROOT, relative_path),
                       "w") as f:
                 print("   writing %s to %s" % (upload, relative_path))

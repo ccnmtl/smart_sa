@@ -150,7 +150,8 @@ class InterventionAdminViewTest(TestCase):
         self.assertContains(resp, "Please enter password")
         # make a POST request with password to actually see the page
         resp = self.client.post(
-            "/manage/participant/%d/view/" % t.id, {'password': "test"})
+            "/manage/participant/%d/view/" % t.id,
+            {'password': "test"})  # nosec B105
         self.assertEqual(resp.status_code, 200)
         self.assertNotContains(resp, "Please enter password")
 

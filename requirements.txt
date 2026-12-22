@@ -76,7 +76,11 @@ ctlsettings==0.4.2
 pbr==7.1.3
 PyYAML==6.0.1 # MIT
 stevedore>=5.10.0 # Apache-2.0
-bandit==1.7.1
+mdurl==0.1.2  # for markdown-it-py
+markdown-it-py==4.4.0  # for rich
+Pygments==2.21.1  # for rich
+rich==15.0.0  # for bandit
+bandit==1.9.4
 
 entrypoints==0.4
 
