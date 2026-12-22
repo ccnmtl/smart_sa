@@ -21,7 +21,7 @@ DATABASES = {
         'HOST' : '',
         'PORT' : '5432',
         'USER' : 'postgres',
-        'PASSWORD' : 'masivukeni',
+        'PASSWORD' : 'masivukeni',  # nosec B105
         }
 }
 

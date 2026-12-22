@@ -466,7 +466,7 @@ def update_uploaded_files(uploads):
             os.makedirs(full_dir)
         except OSError:
             pass
-        r = requests.get(upload)
+        r = requests.get(upload, timeout=60)
         with open(os.path.join(settings.MEDIA_ROOT, relative_path), "w") as f:
             #   writing %s to %s" % (upload, relative_path)
             f.write(r.text)

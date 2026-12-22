@@ -17,7 +17,7 @@ DATABASES = {
         'HOST': '',
         'PORT': '',
         'USER': '',
-        'PASSWORD': '',
+        'PASSWORD': '',  # nosec B105
         'ATOMIC_REQUESTS': False
     }
 }
